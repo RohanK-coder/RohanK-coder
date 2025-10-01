@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Rohan
 
 🎓 Master's in Computer Science student at **California State University, Long Beach**  
-💻 Passionate about **Full Stack Development, Artificial Intelligence, and Blockchain**  
+💻 Passionate about **Full Stack Development, Artificial Intelligence, Blockchain and Systems Programming**  
 🏀 Former university **basketball player** | 🌱 Community contributor  
 
 ---
