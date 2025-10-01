@@ -46,7 +46,7 @@
 ---
 
 ## 📫 Connect with Me
-- 💼 [LinkedIn]([https://www.linkedin.com/](https://www.linkedin.com/in/rohan-kommathoti-108055216/))  
+- 💼 [LinkedIn](https://www.linkedin.com/in/rohan-kommathoti-108055216/) 
 - 🐙 [GitHub](https://github.com/Rohank-coder)  
 - ✉️ Email: rohankommathoti22@gmail.com  
 
