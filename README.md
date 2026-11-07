@@ -7,8 +7,7 @@
 ---
 
 ## 🧑‍💻 About Me
-- 🔭 Currently exploring **MERN Stack, Deep Learning, and Systems Programming**  
-- 🎯 Career goal: Build a **blockchain-based startup in India** to revolutionize secure transactions  
+- 🔭 Currently exploring **MERN Stack, Deep Learning, and Systems Programming**    
 - 🌍 Tech enthusiast who loves combining **research, coding, and innovation**  
 - 📚 Strong background in **Java, Python, JavaScript, TypeScript, PHP**  
 - 🗄️ Database skills: **MySQL, MongoDB, Cassandra, Redis**  
